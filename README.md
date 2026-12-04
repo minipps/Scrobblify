@@ -8,16 +8,16 @@ A [Spicetify](https://spicetify.app) extension that scrobbles what you play on S
 
 **Marketplace:** search for Scrobblify in the Extensions tab.
 
-**Manually:** copy [`scrobble.js`](scrobble.js) to your Spicetify `Extensions` folder (`~/.config/spicetify/Extensions` on Linux and macOS, `%appdata%\spicetify\Extensions` on Windows), then run:
+**Manually:** copy [`scrobblify.js`](scrobblify.js) to your Spicetify `Extensions` folder (`~/.config/spicetify/Extensions` on Linux and macOS, `%appdata%\spicetify\Extensions` on Windows), then run:
 
 ```sh
-spicetify config extensions scrobble.js
+spicetify config extensions scrobblify.js
 spicetify apply
 ```
 
 ## Set up
 
-Click your profile picture, choose **Scrobble settings**, and add a server:
+Click your profile picture, choose **Scrobblify settings**, and add a server:
 
 | Service | API URL | Token |
 | --- | --- | --- |
@@ -37,4 +37,8 @@ For any other server, use its ListenBrainz API URL. The server must allow cross-
 
 ## Development
 
-Everything is in `scrobble.js`, with no build step. Run the tests with `node test.mjs`.
+Everything is in `scrobblify.js`, with no build step. Run the tests with `node test.mjs`.
+
+## License
+
+[GPL-3.0](LICENSE)

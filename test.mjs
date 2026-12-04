@@ -15,7 +15,7 @@ const Player = {
   getDuration: () => 200_000,
   addEventListener: (type, fn) => (on[type] = fn),
 };
-vm.runInNewContext(readFileSync(new URL("scrobble.js", import.meta.url), "utf8"), {
+vm.runInNewContext(readFileSync(new URL("scrobblify.js", import.meta.url), "utf8"), {
   Date: { now: () => clock },
   console: { warn() {} },
   localStorage: { getItem: (k) => store[k] ?? null, setItem: (k, v) => (store[k] = v) },

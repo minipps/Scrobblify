@@ -51,7 +51,7 @@ Spicetify.Events.webpackLoaded.on(() => {
       while (server.queue.length) {
         const listen = server.queue[0];
         const status = await send(server, listen);
-        if (status === 401 || status === 403) Spicetify.showNotification(`Scrobble: ${server.url} rejected the token`, true);
+        if (status === 401 || status === 403) Spicetify.showNotification(`Scrobblify: ${server.url} rejected the token`, true);
         // 400 and 409 (duplicate) will never succeed, so drop those instead of blocking the queue.
         if (status === 400 || status === 409) console.warn("[scrobble] dropped", status, listen);
         else if (status < 200 || status > 299) throw new Error(`HTTP ${status}`);
@@ -196,16 +196,16 @@ Spicetify.Events.webpackLoaded.on(() => {
         save();
         servers.forEach(flush);
         Spicetify.PopupModal.hide();
-        Spicetify.showNotification("Scrobble settings saved");
+        Spicetify.showNotification("Scrobblify settings saved");
       } catch (err) {
         status.textContent = err.message;
       } finally {
         button.disabled = false;
       }
     };
-    Spicetify.PopupModal.display({ title: "Scrobble", content: form, isLarge: true });
+    Spicetify.PopupModal.display({ title: "Scrobblify settings", content: form, isLarge: true });
   }
-  new Spicetify.Menu.Item("Scrobble settings", false, openSettings).register();
+  new Spicetify.Menu.Item("Scrobblify settings", false, openSettings).register();
 
   servers.forEach(flush);
 });
