@@ -1,0 +1,9 @@
+{
+  "name": "Scrobblify",
+  "description": "Scrobble to ListenBrainz, Koito, Maloja and other ListenBrainz-compatible servers.",
+  "preview": "preview.png",
+  "main": "scrobble.js",
+  "readme": "README.md",
+  "authors": [{ "name": "minipps", "url": "https://github.com/minipps" }],
+  "tags": ["scrobble", "listenbrainz", "koito", "maloja"]
+}
